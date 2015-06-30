@@ -11,13 +11,14 @@ When this is deployed successfully, it demonstrates:
 
 The following URLs can be leveraged to execute the underlying services:
 
-**RMI**
+##RMI
 ```http://localhost:8080/sample-app-web/rest/BookingService/sendEvent?message=Hello world!```
 
-**Remote EJB**
+##Remote EJB
+
 ```http://localhost:8080/sample-app-web/rest/BookingService/registerUser?name=Brad Davis&password=123123&userName=braddavis3```
 
-**Local EJB**
+##Local EJB
 ```http://localhost:8080/sample-app-web/rest/BookingService/sendNotification?message=Hello world!```
 
 
