@@ -1,3 +1,5 @@
+This application was created to demonstrate deploying a Websphere application to JBoss.  Leverage JBoss Windup to migrate the Websphere EJB and Web descriptors to JBoss EAP compatible configurations.
+
 When this is deployed successfully, it demonstrates:
 
 * RMI
@@ -18,5 +20,4 @@ The following URLs can be leveraged to execute the underlying services:
 
 ##Local EJB
 ```http://localhost:8080/sample-app-web/rest/BookingService/sendNotification?message=Hello world!```
-
 
