@@ -1,5 +1,3 @@
-Welcome to the windup-lab-samples wiki!
-
 When this is deployed successfully, it demonstrates:
 
 * RMI
